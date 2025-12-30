@@ -1,5 +1,3 @@
-# **introduction**
-
 Emmer is a self-hosted API for CRUD-ing JSON data on different storage providers (local, S3, azure blob, ...). Typical use-cases are quick data storage tasks in personal projects, and creating/mocking APIs. Advantages are:
 - Simplicity: Run `go install github.com/TimoKats/emmer@latest` to start (with sensible defaults). No config needed.
 - Interoperability: Creates JSON files that other programs can interact with, an API that all programming languages can interact with, multiple storage providers, etc.
