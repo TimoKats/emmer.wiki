@@ -36,7 +36,7 @@ If you access a list, you can append the value (that's currently in your request
 Next, a comment can be added by sending the following body to `/api/article1/comments?mode=append` add a comment. Note, you can keep sending PUT requests to this endpoint to add comments.
 
 ```json
-{"text": "great job!, "username": "timo"}
+{"text": "great job!", "username": "timo"}
 ```
 
 #### Increment
