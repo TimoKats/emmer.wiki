@@ -13,6 +13,9 @@ This endpoint is based on your JSON structure. So the example below is for CRUD-
 DELETE/PUT/GET: /api/file/key1/key2/...
 ```
 
+Note, the first step (after /api/) refers to the file, the steps thereafter refer to the json path. However, you can also create a folder path before you access the json file itself. For this, use '--' to create folder steps. For example, GET '/api/file--with--path/test/0' will access
+'[test][0]' for the file 'file/with/path.json'.
+
 ### Modes
 You can add data with different modes. By default, it will be add/overwrite. However, you can also append (if it's an array) or increment (if it's a number) values. This is done by setting the 'mode' parameter when doing a PUT request.
 
