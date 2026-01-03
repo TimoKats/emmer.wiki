@@ -26,3 +26,18 @@ In simple terms, the API is based on your JSON structure. So the example below i
 ```
 DELETE/PUT/GET: /api/file/key1/key2/...
 ```
+
+### Examples
+A get request that gets a json key in the file users.json.
+<div align="center">
+<img width="60%" alt="emmer-1 drawio" src="https://github.com/user-attachments/assets/596fa3c2-2d42-4264-8cc1-ae8c608e129a" />
+</div>
+
+A put request (using append mode) that adds a city. Note how it turns the value into a list before it appends the value.
+<div align="center">
+<img width="60%"  alt="emmer-2 drawio" src="https://github.com/user-attachments/assets/4db8ea92-e121-4b47-8f0c-72d4a5d7ed8f" />
+</div>
+
+
+
+
