@@ -30,12 +30,13 @@ DELETE/PUT/GET: /api/file/key1/key2/...
 ### Examples
 A get request that gets a json key in the file users.json.
 <div align="center">
-<img width="60%" alt="emmer-1 drawio" src="https://github.com/user-attachments/assets/596fa3c2-2d42-4264-8cc1-ae8c608e129a" />
+<img width="60%" alt="big-emmer-1 drawio" src="https://github.com/user-attachments/assets/6065eb19-0aec-4a3e-bb97-610a3100dc70" />
 </div>
+
 
 A put request (using append mode) that adds a city. Note how it turns the value into a list before it appends the value.
 <div align="center">
-<img width="60%"  alt="emmer-2 drawio" src="https://github.com/user-attachments/assets/4db8ea92-e121-4b47-8f0c-72d4a5d7ed8f" />
+<img width="60%" alt="large-emmer-2 drawio" src="https://github.com/user-attachments/assets/89936b9b-7e86-451e-8534-138b5faca2b4" />
 </div>
 
 
