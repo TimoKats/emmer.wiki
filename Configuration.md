@@ -20,6 +20,8 @@ A connector refers to a storage provider. For example, we can write the JSON fil
 - Local filesystem. By default, writes to ~/.emmer or ~/.local/share/emmer (if you have XDG set).
 - You can write to a custom folder path by setting EM_FOLDER env variable. Use absolute paths!
 
+Note, if you run emmer in a docker container, the default EM_FOLDER is /data. Hence, mount this path if you want to create persistent storage.
+
 ### S3
 - Requires standard AWS stuff, like AWS_SECRET_ACCESS_KEY, AWS_ACCESS_KEY_ID, AWS_SESSION_TOKEN, AWS_REGION
 - EM_S3_BUCKET: Name of the S3 bucket that stores the JSON files.
