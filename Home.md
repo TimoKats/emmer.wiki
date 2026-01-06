@@ -19,6 +19,12 @@ foo@bar:~$ emmer -p 2112
 
 ```
 
+Note, if you haven't used go install before, please add the following line to your .bashrc.
+
+```bash
+export PATH="$PATH:$HOME/go/bin"
+```
+
 ## Usage
 
 In simple terms, the API is based on your JSON structure. So the example below is for CRUD-ing `[key1][key2]` in `file.json`. The value (which can be anything) is then added to the body of the request. Moreover, there are helper functions for appending and incrementing values.
