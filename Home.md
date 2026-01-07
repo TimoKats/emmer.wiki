@@ -19,7 +19,7 @@ foo@bar:~$ emmer -p 2112
 
 ```
 
-Note, if you haven't used go install before, please add the following line to your .bashrc.
+Note, if you haven't used go install before, please add the following line to your .bashrc. If you don't use bash, use [this blog](https://jvns.ca/blog/2025/02/13/how-to-add-a-directory-to-your-path) to configure the path on your system.
 
 ```bash
 export PATH="$PATH:$HOME/go/bin"
