@@ -6,6 +6,9 @@ Health check endpoint, accepts all methods.
 ## /commit
 Takes POST requests, writes current cache to the filesystem.
 
+## /cache
+Send DELETE request here to remove all cache (and free memory).
+
 ## /api/...
 This endpoint is based on your JSON structure. So the example below is for CRUD-ing `[key1][key2]` in `file.json`. The value (which can be anything) is then added to the body of the request. 
 
