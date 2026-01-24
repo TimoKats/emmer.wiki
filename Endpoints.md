@@ -45,3 +45,5 @@ Next, a comment can be added by sending the following body to `/api/article1/com
 #### Increment
 Increment mode in/decreases a numeric value. By default, increases a value by 1. If you have a numeric value in the body, then that is used instead.
 
+#### Fs
+Using mode 'fs' is only relevant for GET request (very complex I know) if you don't want to read from cache, but instead directly from the filesystem. Also updates the cache.
