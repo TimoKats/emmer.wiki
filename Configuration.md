@@ -29,3 +29,7 @@ Note, if you run emmer in a docker container, the default EM_FOLDER is /data. He
 ## Port
 The default port is 2112. If you want to change this, you can set the EM_PORT variable or add the -p flag when invoking emmer.
 
+## Logs
+You can see debug logs (in json format) by setting EM_DEBUGMODE=true.
+
+
